@@ -1,5 +1,5 @@
 # Builder runs natively on the build host and cross-compiles, so no QEMU is needed for other targets.
-FROM --platform=$BUILDPLATFORM golang:1.27.3@sha256:921f61120011c774a7b37fd80bd3c3d259636090d3cd002b6a344322a0328082 AS builder
+FROM --platform=$BUILDPLATFORM golang:1.27.5@sha256:3e9fdd830830e9c6005d172aefd8a14aa1fd193c9975c6cb244b7810173f6d1a AS builder
 
 ARG TARGETOS
 ARG TARGETARCH
